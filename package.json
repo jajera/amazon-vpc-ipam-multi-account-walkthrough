@@ -15,8 +15,8 @@
   },
   "dependencies": {
     "@astrojs/markdown-remark": "^7.4.0",
-    "@astrojs/starlight": "^0.43.3",
-    "astro": "^7.5.2",
+    "@astrojs/starlight": "^0.43.4",
+    "astro": "^7.5.3",
     "starlight-base-path": "^0.2.1"
   },
   "overrides": {
